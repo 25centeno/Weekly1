@@ -1,0 +1,249 @@
+@keyframes background {
+    0%{background-position: 200% 100%; background-color: red;}
+    33%{ background-color: lightgreen;}
+    50%{background-position: 100% 50%;}
+    66%{ background-color: blue;}
+    100%{background-position: 0% 0%; background-color: red;}
+}
+
+
+*
+{
+    font-family: Comic Sans MS, sans-serif;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: black;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+html
+{
+    background-image: url(WolfyBackground.png);
+    background-size: 50px;
+    animation: background linear infinite 100s;
+}
+
+body
+{
+    height: 100vh;
+    background-color: white;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    max-width: 1000px;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+article
+{
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 10px 0px 10px 0px;
+    max-width: 750px;
+}
+
+footer
+{
+    padding: 20px 0px;
+}
+
+footer p
+{
+    color: lightgray;
+}
+
+#BLC
+{
+    background-color: lightblue;
+    padding-bottom: 5px;
+}
+
+#BLC div
+{
+    padding: 10px;
+    margin: 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+#BLC *
+{
+    color: white;
+}
+
+#problem
+{
+    color: lightslategrey;
+    display: inline-block;
+    border-bottom: 5px dashed white;
+    width: 200px;
+}
+
+#correctOrWrong
+{
+    display: inline-block;
+    background-color: lightgrey;
+    margin-top: 10px;
+    padding: 5px;
+    border-radius: 10px;
+    font-style: italic;
+    width: 200px;
+}
+
+#input
+{
+    background-color: rgba(255, 255, 255, 0.2);
+    height: 40px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px;
+    border: 3px dashed white;
+    outline: none;
+    color: black;
+    text-align: center;
+}
+
+#input:hover
+{
+    border-color: darkslategray;
+}
+
+#input:focus
+{
+    border-color: darkslategray;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+#easyMode
+{
+    background-color: lightgreen;
+    border-radius: 10px;
+    border: 3px dashed white;
+    width: 75px;
+}
+
+#easyMode:hover
+{
+    border-color: lime;
+}
+
+#easyMode:active
+{
+    background-color: limegreen;
+}
+
+#normalMode 
+{
+    background-color: orange;
+    border-radius: 10px;
+    border: 3px dashed white;
+    width: 75px;
+}
+
+#normalMode:hover
+{
+    border-color: rgb(250, 125, 0);
+}
+
+#normalMode:active
+{
+    background-color: rgb(230, 115, 0);
+}
+
+#hardMode
+{
+    background-color: lightcoral;
+    border-radius: 10px;
+    border: 3px dashed white;
+    width: 75px;
+}
+
+#hardMode:hover
+{
+    border-color: orangered;
+}
+
+#hardMode:active
+{
+    background-color: crimson;
+}
+
+#easyMode:disabled, #go:disabled, #hardMode:disabled, #normalMode:disabled, #skip:disabled, #input:disabled
+{
+    background-color: grey;
+    border: none;
+}
+
+#go
+{
+    background-color: lightgreen;
+    border-radius: 25px;
+    width: 40px;
+    border: 3px dashed white;
+    height: 40px;
+}
+
+#go:hover
+{
+    border-color: lime;
+}
+
+#go:active
+{
+    background-color: limegreen;
+}
+
+#skip
+{
+    background-color: lightgray;
+    border-radius: 25px;
+    width: 40px;
+    border: 3px dashed white;
+    height: 40px;
+}
+
+#skip:hover
+{
+    border-color: darkgray;
+}
+
+#skip:active
+{
+    background-color: grey;
+}
+
+#score, #lives, #skips, #time
+{
+    font-style: italic;
+    font-weight: 100;
+}
+
+#score
+{
+    -webkit-text-stroke: green 0.5px;
+}
+
+#lives
+{
+    -webkit-text-stroke: red 0.5px;
+}
+
+#skips
+{
+    -webkit-text-stroke: blue 0.5px;
+}
+
+#time
+{
+    -webkit-text-stroke: black 0.5px;
+}
+
+#scoreDiv h3
+{
+    padding: 5px;
+}
